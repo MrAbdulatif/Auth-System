@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Auth System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="dashboard-nav">
+            <div class="logo">
+                <span class="logo-icon">🔐</span>
+                <span class="logo-text">AuthPro</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#" class="nav-link active">Dashboard</a>
+                <a href="#" class="nav-link">Profil</a>
+                <a href="#" class="nav-link">Sozlamalar</a>
+            </div>
+            <button id="logoutBtn" class="btn-secondary-small">Chiqish</button>
+        </nav>
+
+        <div class="dashboard-content">
+            <div class="welcome-section">
+                <h1>Xush kelibsiz, <span id="userName">Foydalanuvchi</span>!</h1>
+                <p>Siz muvaffaqiyatli tizimga kirdingiz</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">👤</div>
+                    <div class="stat-info">
+                        <h3>Hisob ma'lumotlari</h3>
+                        <p id="userEmail">email@example.com</p>
+                        <p id="userUsername">@username</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">📅</div>
+                    <div class="stat-info">
+                        <h3>A'zo bo'lgan sana</h3>
+                        <p id="joinDate">2024-01-01</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🔒</div>
+                    <div class="stat-info">
+                        <h3>Xavfsizlik holati</h3>
+                        <p class="status-badge">✅ Faol</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h3>📋 Sizning ma'lumotlaringiz</h3>
+                <div class="info-content" id="userInfo">
+                    <!-- User info will be displayed here -->
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn-secondary" id="changePasswordBtn">Parolni o'zgartirish</button>
+                <button class="btn-danger" id="deleteAccountBtn">Hisobni o'chirish</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
