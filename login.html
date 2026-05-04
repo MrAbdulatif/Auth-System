@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirish | Auth System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="logo-mini">
+                    <span class="logo-icon">🔐</span>
+                    <span class="logo-text">AuthPro</span>
+                </div>
+                <h2>Hisobingizga kiring</h2>
+                <p>Xush kelibsiz! Iltimos, ma'lumotlaringizni kiriting</p>
+            </div>
+
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="loginUsername">Username yoki Email</label>
+                    <input type="text" id="loginUsername" placeholder="username yoki email" required>
+                    <div class="error-message" id="loginUsernameError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Parol</label>
+                    <input type="password" id="loginPassword" placeholder="••••••••" required>
+                    <div class="error-message" id="loginPasswordError"></div>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="rememberMe">
+                    <label for="rememberMe">Meni eslab qol</label>
+                </div>
+
+                <button type="submit" class="btn-primary btn-block">Kirish</button>
+
+                <div class="auth-footer">
+                    <p>Hisobingiz yo'qmi? <a href="register.html">Ro'yxatdan o'tish</a></p>
+                </div>
+            </form>
+
+            <div class="demo-credentials">
+                <p>Demo ma'lumotlar:</p>
+                <code>Username: demo | Parol: demo123</code>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
