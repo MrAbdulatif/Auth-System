@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ro'yxatdan o'tish | Auth System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="logo-mini">
+                    <span class="logo-icon">🔐</span>
+                    <span class="logo-text">AuthPro</span>
+                </div>
+                <h2>Hisob yaratish</h2>
+                <p>Yangi hisob yarating va barcha imkoniyatlardan foydalaning</p>
+            </div>
+
+            <form id="registerForm" class="auth-form">
+                <div class="form-group">
+                    <label for="fullname">To'liq ism</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Ism Familiyangiz" required>
+                    <div class="error-message" id="fullnameError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email manzil</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    <div class="error-message" id="emailError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="foydalanuvchi_nomi" required>
+                    <div class="error-message" id="usernameError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Parol</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" required>
+                    <div class="password-strength" id="passwordStrength"></div>
+                    <div class="error-message" id="passwordError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Parolni tasdiqlang</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="••••••••" required>
+                    <div class="error-message" id="confirmError"></div>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">Men <a href="#">foydalanish shartlari</a> bilan tanishdim</label>
+                </div>
+
+                <button type="submit" class="btn-primary btn-block">Ro'yxatdan o'tish</button>
+
+                <div class="auth-footer">
+                    <p>Hisobingiz bormi? <a href="login.html">Kirish</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
